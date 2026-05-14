@@ -1,0 +1,43 @@
+{
+  "feature_columns": [
+    "fever",
+    "headache",
+    "body_ache",
+    "cough",
+    "sore_throat",
+    "runny_nose",
+    "fatigue",
+    "chills",
+    "nausea",
+    "vomiting",
+    "diarrhea",
+    "rash",
+    "joint_pain",
+    "abdominal_pain",
+    "shortness_of_breath",
+    "chest_tightness",
+    "dizziness",
+    "loss_of_appetite",
+    "dehydration",
+    "eye_pain",
+    "swollen_lymph_nodes",
+    "night_sweats",
+    "muscle_weakness",
+    "confusion",
+    "bleeding_gums"
+  ],
+  "label_classes": [
+    "Allergic Rhinitis",
+    "Anemia Related Fatigue",
+    "Bronchitis",
+    "COVID-19 Likelihood",
+    "Common Cold",
+    "Dengue Possibility",
+    "Gastroenteritis",
+    "Influenza",
+    "Migraine",
+    "Streptococcal Sore Throat (possible)",
+    "Urinary Tract Infection",
+    "Viral Fever"
+  ]
+}
